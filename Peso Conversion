@@ -1,0 +1,60 @@
+#include<iostream>
+using namespace std;
+
+int main()
+
+{
+    double peso;
+    int choice;
+
+    cout << "===== CURRENCY CONVERTER =====" << endl;
+    cout << "1. Peso to American Dollar" << endl;
+    cout << "2. Peso to Japanese Yen" << endl;
+    cout << "3. Peso to Great British Pound" << endl;
+    cout << "4. Peso To Korean Won" << endl;
+    cout << "5. Peso to Hong Kong Dollar" << endl;
+
+    cout << "\nENTER YOUR CHOICE: ";
+    cin >> choice;
+
+    cout << "ENTER AMOUNT IN PESO: ";
+    cin >> peso;
+
+    {
+        if(peso <= 0) {
+            cout << "\nINVALID AMOUNT!" << endl;
+        }
+
+        else if(choice == 1) {
+            cout << "\nPeso to American Dollar: $"
+                 << peso / 63.74 << endl;
+        }
+
+        else if(choice == 2) {
+            cout << "\nPeso to Japanese Yen: ¥"
+                 << peso / 0.4050 << endl;
+        }
+
+        else if(choice == 3) {
+            cout << "\nPeso to Great British Pound: £"
+                 << peso / 85.4404 << endl;
+        }
+
+        else if(choice == 4) {
+            cout << "\nPeso to Korean Won: ₩"
+                 << peso / 0.0477 << endl;
+        }
+
+        else if (choice == 5) {
+            cout << "\nPESO TO HONG KONG DOLLAR: HK$"
+                 << peso / 8.1384 << endl;
+        }
+
+        else 
+       {
+            cout << "\nINVALID CHOICE" << endl;
+       }
+    }
+
+    return 0;
+}
